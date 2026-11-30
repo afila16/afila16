@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi there! 👋 I'm Afila Banu
 
-<!--
-**afila16/afila16** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### MCA Student | Generative AI | Cloud Computing | Cybersecurity
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👩‍💻 About Me
+
+- 🎓 MCA Student with a focus on Generative AI
+- 💻 BCA Graduate in Cloud Technology and Information Security
+- ☁️ Interested in Cloud Computing and Artificial Intelligence
+- 🔐 Passionate about Cybersecurity and emerging technologies
+- 🚀 Exploring new technologies and building projects
+
+## 🛠️ Technical Interests
+
+- Generative AI
+- Cloud Computing
+- Python
+- Cybersecurity
+- Full Stack Development
+
+## 📂 Projects
+
+**1. Digital Twin Based Cloud Honeypot Framework for Security Testing**
+- A cloud security project focused on honeypot deployment and attack analysis.
+
+**2. Mini Project**
+- Exploring practical technology solutions through project development.
+
+## 📜 Certifications
+
+- NPTEL Elite Certification – Cloud Computing (2026)
+
+## 🔗 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/afila-banu
+
+---
+
+⭐ Thanks for visiting my profile!
